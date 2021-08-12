@@ -3,6 +3,8 @@
 **1. Image Search**
   * _Architecture_
 
+   <img align="center" width="690" height="400" src="https://github.com/aashishyadavally/rubrix/blob/main/notebooks/images/architecture_imsearch.png">
+
   * _Video Summary_
 
    Click on the GIF below to learn how image search in ``rubrix`` works:
@@ -11,6 +13,8 @@
 
 **2. Reverse Image Search**
   * _Architecture_
+
+   <img align="center" width="690" height="400" src="https://github.com/aashishyadavally/rubrix/blob/main/notebooks/images/architecture_rimsearch.jpeg">
 
   * _Summary_
 
